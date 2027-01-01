@@ -1,4 +1,4 @@
-<!-- site: https://maddy0001-portfolio.vercel.app -->
+<!-- site: https://maddy0001.vercel.app -->
 <div align="center">
 
 <img src="assets/header.gif" width="800" alt="Madhusuthanan Gunasekaran, with a black hole turning above the name">
@@ -9,7 +9,7 @@
 
 **M.Tech Data Science, SRM Chennai** · Chennai, India
 
-[![Portfolio](https://img.shields.io/badge/Portfolio-0a0603?style=for-the-badge&labelColor=0a0603&color=ffb347)](https://maddy0001-portfolio.vercel.app) [![Resume](https://img.shields.io/badge/Resume-0a0603?style=for-the-badge&labelColor=0a0603&color=ffb347)](https://maddy0001-portfolio.vercel.app/uploads/madhusuthanan-gunasekaran-resume.pdf) [![Email](https://img.shields.io/badge/Email-0a0603?style=for-the-badge&labelColor=0a0603&color=ffb347)](mailto:madhusudhanan0001@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0603?style=for-the-badge&labelColor=0a0603&color=ffb347)](https://linkedin.com/in/madhusuthanan-g-7a67b5213/)
+[![Portfolio](https://img.shields.io/badge/Portfolio-000000?style=for-the-badge&labelColor=000000&color=ffffff)](https://maddy0001.vercel.app) [![Resume](https://img.shields.io/badge/Resume-000000?style=for-the-badge&labelColor=000000&color=ffffff)](https://maddy0001.vercel.app/uploads/madhusuthanan-gunasekaran-resume.pdf) [![Email](https://img.shields.io/badge/Email-000000?style=for-the-badge&labelColor=000000&color=ffffff)](mailto:madhusudhanan0001@gmail.com) [![LinkedIn](https://img.shields.io/badge/LinkedIn-000000?style=for-the-badge&labelColor=000000&color=ffffff)](https://www.linkedin.com/in/madhusuthanan-g-maddy0001/)
 
 </div>
 
@@ -242,7 +242,7 @@ Reads academic papers, searches them by meaning and answers questions across sev
 
 I'm open to AI/ML roles, research collaborations and good problems to solve. Email is the fastest way to reach me.
 
-[Email](mailto:madhusudhanan0001@gmail.com) · [GitHub](https://github.com/maddy0001) · [LinkedIn](https://linkedin.com/in/madhusuthanan-g-7a67b5213/)
+[Email](mailto:madhusudhanan0001@gmail.com) · [GitHub](https://github.com/maddy0001) · [LinkedIn](https://www.linkedin.com/in/madhusuthanan-g-maddy0001/)
 
 ---
 
