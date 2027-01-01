@@ -151,7 +151,7 @@ Scores how ready a retailer is for AI shopping agents. A Random Forest trained o
 
 > Contamination alerts, M.Tech project
 
-Watches water quality and warns before it turns unsafe. An ensemble classifies potability with 73.2% accuracy, a BiLSTM with attention forecasts pH 24 hours ahead, and SHAP explains each alert on a four-level scale from normal to critical.
+Watches water quality and warns before it turns unsafe. An ensemble classifies potability with 73.2% accuracy, a BiLSTM with attention forecasts pH 24 hours ahead, and SHAP explains each alert on a four-level scale from normal to critical. I presented the paper behind it at the ICESC 2026 conference.
 
 **90.9%** anomaly F1 · **&lt;50ms** alert latency · **0.912** forecast R²
 
@@ -185,6 +185,7 @@ Reads academic papers, searches them by meaning and answers questions across sev
 
 | Result | Event | Year |
 |---|---|---|
+| **Paper** | ICESC 2026, real-time water quality monitoring | 2026 |
 | **Top 5** | TANFINET Hackathon, NetFault-AI | 2026 |
 | **Finalist** | StudAI Foundry Hackathon, AutoFlow AI | 2026 |
 | **Finalist** | SAP × Great Lakes HackFest, AgentReady Score | 2026 |
@@ -195,6 +196,8 @@ Reads academic papers, searches them by meaning and answers questions across sev
 | Certificate | Issuer |
 |---|---|
 | Agentic AI Internship 7.0 | Infosys Springboard |
+| Agentic AI Foundations Associate | Oracle |
+| GCI World 2026, Data Science | The University of Tokyo |
 | Certified Cloud Practitioner | AWS |
 | Certified AI Practitioner | AWS |
 | Certified Software Tester | ISTQB |
